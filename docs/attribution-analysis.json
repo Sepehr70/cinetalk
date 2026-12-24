@@ -1,0 +1,178 @@
+{
+  "subtitle": "F:/file f/desk/Midnight.Sun.2018_WorldSubtitle/Midnight Sun (2018) BluRay.srt",
+  "totalCues": 1186,
+  "attributedCues": 729,
+  "unattributedCues": 457,
+  "candidates": [
+    {
+      "name": "کیتی",
+      "count": 15
+    },
+    {
+      "name": "چارلی",
+      "count": 12
+    },
+    {
+      "name": "مورگان",
+      "count": 3
+    }
+  ],
+  "profiles": [
+    {
+      "name": "مورگان",
+      "lines": 366
+    },
+    {
+      "name": "کیتی",
+      "lines": 363
+    }
+  ],
+  "gapsBetweenAttributedLines": {
+    "median": 2.9,
+    "over12s": 25,
+    "over60s": 11,
+    "max": 384.5
+  },
+  "first20Unattributed": [
+    {
+      "index": 1,
+      "start": 0.555,
+      "text": "ارائه شده توسط وبسایت رسانه کوچک .: LiLMeDiA.TV :.",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 2,
+      "start": 9.555,
+      "text": "رسانه‌ی اینترنتی نایت‌مووی تقدیم می‌کند NightMovie.Co",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 3,
+      "start": 55.56,
+      "text": "یه رویای تکراری می‌بینم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 4,
+      "start": 58.661,
+      "text": "توش یه دختر کوچیکم که کنار مادرم نشستم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 5,
+      "start": 61.227,
+      "text": "و مادرم برام آواز میخونه",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 6,
+      "start": 64.26,
+      "text": "گرمای آفتاب روی پوستم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 7,
+      "start": 67.227,
+      "text": "و آرامش دستاش که دورم هست رو حس میکنم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 8,
+      "start": 70.326,
+      "text": "و دلم میخواد همونجا بمونم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 9,
+      "start": 73.394,
+      "text": "برای همیشه",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 10,
+      "start": 75.327,
+      "text": "وقتی بیدار میشم، دلم برای رویا تنگ میشه",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 11,
+      "start": 78.928,
+      "text": "خیلی دلم میخواد که این رویا واقعی باشه",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 12,
+      "start": 81.728,
+      "text": "ولی غیرممکنه",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 13,
+      "start": 84.394,
+      "text": "چون وقتی خیلی کوچیک بودم مادرم فوت کرد",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 14,
+      "start": 87.493,
+      "text": "و منم نمیتونم بیرون و زیر آفتاب برم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 15,
+      "start": 89.461,
+      "text": "به هیچ عنوان",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 16,
+      "start": 91.161,
+      "text": "من یه بیماری ژنتیکی به اسم گزرودرما پیگمنتوزوم\" دارم\"",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 17,
+      "start": 95.593,
+      "text": ".بهش \"ایکس‌پی\" هم میگن معنیش اینه که",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 18,
+      "start": 99.193,
+      "text": "حساسیت شدیدی به نور خورشید دارم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 19,
+      "start": 101.36,
+      "text": "،اگه آفتاب به پوستم بخوره ،سرطان پوست میگیرم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    },
+    {
+      "index": 20,
+      "start": 103.861,
+      "text": "مغزم شروع به از کار افتادن میکنه و ممکنه بمیرم",
+      "previousAttributed": null,
+      "nextAttributed": "#31 مورگان: سلام، مورگان - مشکل اون چیه؟ -"
+    }
+  ]
+}

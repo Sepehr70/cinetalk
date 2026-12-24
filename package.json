@@ -1,0 +1,105 @@
+{
+  "name": "cinetalk",
+  "productName": "CineTalk",
+  "version": "1.0.0",
+  "description": "A video player that lets you talk to the characters of the movie.",
+  "author": "Sepehr Asaadi",
+  "license": "MIT",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "icon": "node scripts/make-icon.mjs",
+    "vendor:mpv": "node scripts/fetch-mpv.mjs",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "node --experimental-transform-types --test tests/*.test.mjs",
+    "test:integration": "node --experimental-transform-types --test tests/integration/*.test.mjs",
+    "test:live": "node --experimental-transform-types --test tests/integration/*.test.mjs",
+    "dist:win": "electron-vite build && electron-builder --win --x64",
+    "dist:linux": "electron-vite build && electron-builder --linux"
+  },
+  "build": {
+    "appId": "app.cinetalk.player",
+    "productName": "CineTalk",
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "files": [
+      "out/**/*",
+      "build/icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/mpv",
+        "to": "mpv",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+        "win": {
+      "target": [
+        { "target": "msi", "arch": ["x64"] },
+        { "target": "nsis", "arch": ["x64"] }
+      ],
+      "icon": "build/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createStartMenuShortcut": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "CineTalk",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "msi": {
+      "oneClick": true,
+      "perMachine": false,
+      "createStartMenuShortcut": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "CineTalk"
+    },
+        "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "AudioVideo",
+      "icon": "build/icon.png",
+      "synopsis": "Video player with AI character chat",
+      "maintainer": "Sepehr Asaadi <Sepehr.sep92@gmail.com>"
+    },
+    "deb": {
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libsecret-1-0",
+        "libmpv2 | libmpv1",
+        "mpv"
+      ]
+    }
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "7zip-bin": "^5.2.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

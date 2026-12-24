@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-17T16:07:31.652Z",
+  "durationMs": 198,
+  "inputs": {
+    "video": "C:\\Users\\tak\\AppData\\Local\\Temp\\sample.mp4",
+    "subtitle": "F:\\file f\\desk\\Midnight.Sun.2018_WorldSubtitle\\Midnight Sun (2018) BluRay.srt",
+    "subtitleBytes": 110689,
+    "encoding": "utf-8-bom"
+  },
+  "movie": {
+    "key": "55e62a37d26c-991017",
+    "title": "sample",
+    "year": null,
+    "path": "C:\\Users\\tak\\AppData\\Local\\Temp\\sample.mp4",
+    "subtitleHash": "3095ecf9820e8c00",
+    "attribution": "heuristic"
+  },
+  "totals": {
+    "cues": 1186,
+    "attributedCues": 729,
+    "characters": 2
+  },
+  "firstAttributedLines": [
+    {
+      "index": 1,
+      "start": 0.555,
+      "end": 9.055,
+      "speaker": null,
+      "confidence": 0,
+      "text": "ارائه شده توسط وبسایت رسانه کوچک .: LiLMeDiA.TV :."
+    },
+    {
+      "index": 2,
+      "start": 9.555,
+      "end": 18.055,
+      "speaker": null,
+      "confidence": 0,
+      "text": "رسانه‌ی اینترنتی نایت‌مووی تقدیم می‌کند NightMovie.Co"
+    },
+    {
+      "index": 3,
+      "start": 55.56,
+      "end": 57.527,
+      "speaker": null,
+      "confidence": 0,
+      "text": "یه رویای تکراری می‌بینم"
+    },
+    {
+      "index": 4,
+      "start": 58.661,
+      "end": 61.225,
+      "speaker": null,
+      "confidence": 0,
+      "text": "توش یه دختر کوچیکم که کنار مادرم نشستم"
+    },
+    {
+      "index": 5,
+      "start": 61.227,
+      "end": 64.258,
+      "speaker": null,
+      "confidence": 0,
+      "text": "و مادرم برام آواز میخونه"
+    },
+    {
+      "index": 6,
+      "start": 64.26,
+      "end": 67.225,
+      "speaker": null,
+      "confidence": 0,
+      "text": "گرمای آفتاب روی پوستم"
+    },
+    {
+      "index": 7,
+      "start": 67.227,
+      "end": 68.795,
+      "speaker": null,
+      "confidence": 0,
+      "text": "و آرامش دستاش که دورم هست رو حس میکنم"
+    },
+    {
+      "index": 8,
+      "start": 70.326,
+      "end": 72.327,
+      "speaker": null,
+      "confidence": 0,
+      "text": "و دلم میخواد همونجا بمونم"
+    },
+    {
+      "index": 9,
+      "start": 73.394,
+      "end": 75.325,
+      "speaker": null,
+      "confidence": 0,
+      "text": "برای همیشه"
+    },
+    {
+      "index": 10,
+      "start": 75.327,
+      "end": 78.926,
+      "speaker": null,
+      "confidence": 0,
+      "text": "وقتی بیدار میشم، دلم برای رویا تنگ میشه"
+    },
+    {
+      "index": 11,
+      "start": 78.928,
+      "end": 81.726,
+      "speaker": null,
+      "confidence": 0,
+      "text": "خیلی دلم میخواد که این رویا واقعی باشه"
+    },
+    {
+      "index": 12,
+      "start": 81.728,
+      "end": 84.392,
+      "speaker": null,
+      "confidence": 0,
+      "text": "ولی غیرممکنه"
+    },
+    {
+      "index": 13,
+      "start": 84.394,
+      "end": 87.491,
+      "speaker": null,
+      "confidence": 0,
+      "text": "چون وقتی خیلی کوچیک بودم مادرم فوت کرد"
+    },
+    {
+      "index": 14,
+      "start": 87.493,
+      "end": 89.459,
+      "speaker": null,
+      "confidence": 0,
+      "text": "و منم نمیتونم بیرون و زیر آفتاب برم"
+    },
+    {
+      "index": 15,
+      "start": 89.461,
+      "end": 91.159,
+      "speaker": null,
+      "confidence": 0,
+      "text": "به هیچ عنوان"
+    },
+    {
+      "index": 16,
+      "start": 91.161,
+      "end": 95.591,
+      "speaker": null,
+      "confidence": 0,
+      "text": "من یه بیماری ژنتیکی به اسم گزرودرما پیگمنتوزوم\" دارم\""
+    },
+    {
+      "index": 17,
+      "start": 95.593,
+      "end": 99.191,
+      "speaker": null,
+      "confidence": 0,
+      "text": ".بهش \"ایکس‌پی\" هم میگن معنیش اینه که"
+    },
+    {
+      "index": 18,
+      "start": 99.193,
+      "end": 101.358,
+      "speaker": null,
+      "confidence": 0,
+      "text": "حساسیت شدیدی به نور خورشید دارم"
+    },
+    {
+      "index": 19,
+      "start": 101.36,
+      "end": 103.859,
+      "speaker": null,
+      "confidence": 0,
+      "text": "،اگه آفتاب به پوستم بخوره ،سرطان پوست میگیرم"
+    },
+    {
+      "index": 20,
+      "start": 103.861,
+      "end": 106.427,
+      "speaker": null,
+      "confidence": 0,
+      "text": "مغزم شروع به از کار افتادن میکنه و ممکنه بمیرم"
+    }
+  ],
+  "roster": [
+    {
+      "name": "مورگان",
+      "aliases": [],
+      "lineCount": 366,
+      "tone": "neutral",
+      "firstLine": 136.26,
+      "lastLine": 5195.274,
+      "topWords": [
+        "کیتی(31)",
+        "چارلی(25)",
+        "کنم(13)",
+        "ولی(11)",
+        "نیست(10)",
+        "دارم(10)",
+        "بهش(9)",
+        "منم(8)"
+      ]
+    },
+    {
+      "name": "کیتی",
+      "aliases": [],
+      "lineCount": 363,
+      "tone": "neutral",
+      "firstLine": 141.461,
+      "lastLine": 5204.774,
+      "topWords": [
+        "چارلی(22)",
+        "کیتی(22)",
+        "باید(15)",
+        "بود(13)",
+        "ولی(11)",
+        "دارم(10)",
+        "کنم(10)",
+        "نمی(9)"
+      ]
+    }
+  ],
+  "fullProfile": {
+    "name": "مورگان",
+    "aliases": [],
+    "lineCount": 366,
+    "firstLine": 136.26,
+    "lastLine": 5195.274,
+    "vocabulary": [
+      {
+        "word": "کیتی",
+        "count": 31
+      },
+      {
+        "word": "چارلی",
+        "count": 25
+      },
+      {
+        "word": "کنم",
+        "count": 13
+      },
+      {
+        "word": "ولی",
+        "count": 11
+      },
+      {
+        "word": "نیست",
+        "count": 10
+      },
+      {
+        "word": "دارم",
+        "count": 10
+      },
+      {
+        "word": "بهش",
+        "count": 9
+      },
+      {
+        "word": "منم",
+        "count": 8
+      },
+      {
+        "word": "میشه",
+        "count": 8
+      },
+      {
+        "word": "بهم",
+        "count": 8
+      },
+      {
+        "word": "باید",
+        "count": 8
+      },
+      {
+        "word": "خونه",
+        "count": 8
+      },
+      {
+        "word": "اینکه",
+        "count": 7
+      },
+      {
+        "word": "همه",
+        "count": 7
+      },
+      {
+        "word": "نمی",
+        "count": 7
+      },
+      {
+        "word": "روز",
+        "count": 6
+      },
+      {
+        "word": "پرایس",
+        "count": 6
+      },
+      {
+        "word": "هست",
+        "count": 6
+      },
+      {
+        "word": "فرد",
+        "count": 6
+      },
+      {
+        "word": "کردم",
+        "count": 6
+      },
+      {
+        "word": "شدم",
+        "count": 5
+      },
+      {
+        "word": "میکنم",
+        "count": 5
+      },
+      {
+        "word": "آهنگ",
+        "count": 5
+      },
+      {
+        "word": "سال",
+        "count": 5
+      },
+      {
+        "word": "آماده",
+        "count": 5
+      },
+      {
+        "word": "دوست",
+        "count": 5
+      },
+      {
+        "word": "واسه",
+        "count": 5
+      },
+      {
+        "word": "بیرون",
+        "count": 5
+      },
+      {
+        "word": "داری",
+        "count": 5
+      },
+      {
+        "word": "فکر",
+        "count": 5
+      }
+    ],
+    "tone": "neutral",
+    "toneScores": {
+      "aggressive": 0,
+      "warm": 0,
+      "sarcastic": 0,
+      "fearful": 0,
+      "formal": 0,
+      "playful": 0
+    },
+    "relationships": [
+      {
+        "name": "کیتی",
+        "weight": 2084
+      }
+    ],
+    "sampleLines": [
+      "سلام، مورگان - مشکل اون چیه؟ -",
+      "چیکار داری میکنی؟",
+      "واسه همین یه نگاه سریع بهش انداختم",
+      "خب، چارلی قراره ساعت 8 خونه‌ی گارور باشه",
+      "... اون چیزی درمورد - هنوز بهش نگفتم -",
+      "این اولین اجرای زنده‌ایه که میبینی - آره -",
+      "‫بعدش اون جواب منو میده ‫و بعدش باهم ملاقات می‌کنیم",
+      "‫دیگه نمی‌تونم بنوازم"
+    ]
+  }
+}

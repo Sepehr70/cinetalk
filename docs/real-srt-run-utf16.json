@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-14T01:27:33.996Z",
+  "durationMs": 147,
+  "inputs": {
+    "video": "C:\\Users\\tak\\AppData\\Local\\Temp\\sample.mp4",
+    "subtitle": "F:\\file f\\desk\\Everything.Everything.2017_WorldSubtitle\\Everything.Everything.2017.720p.BluRay.x264-GECKOS.srt",
+    "subtitleBytes": 127020,
+    "encoding": "utf-16le-bom"
+  },
+  "movie": {
+    "key": "55e62a37d26c-991017",
+    "title": "sample",
+    "year": null,
+    "path": "C:\\Users\\tak\\AppData\\Local\\Temp\\sample.mp4",
+    "subtitleHash": "ee08af56e7cfe949",
+    "attribution": "heuristic"
+  },
+  "totals": {
+    "cues": 980,
+    "attributedCues": 218,
+    "characters": 2
+  },
+  "firstAttributedLines": [
+    {
+      "index": 1,
+      "start": 48.715,
+      "end": 51.138,
+      "speaker": null,
+      "confidence": 0,
+      "text": "اینجا اتاق موردعلاقه‏ی من‏ـه"
+    },
+    {
+      "index": 2,
+      "start": 56.932,
+      "end": 58.4,
+      "speaker": null,
+      "confidence": 0,
+      "text": "اکثر روزا اینجارو دوست دارم"
+    },
+    {
+      "index": 3,
+      "start": 58.6,
+      "end": 62.65,
+      "speaker": null,
+      "confidence": 0,
+      "text": "چون می‏تونم تصور کنم که شیشه ناپدید میشه و می‏تونم برم بیرون"
+    },
+    {
+      "index": 4,
+      "start": 96.74,
+      "end": 101.74,
+      "speaker": null,
+      "confidence": 0,
+      "text": "::. ارائه‌ای مشترک از آی مــووی و شــوتـایـم .:: « WwW.Show-Time.iN » «WwW.iMovie_DL.Co »"
+    },
+    {
+      "index": 5,
+      "start": 101.788,
+      "end": 105.788,
+      "speaker": null,
+      "confidence": 0,
+      "text": ":مترجمين Zaaraa,mml.moh"
+    },
+    {
+      "index": 6,
+      "start": 105.812,
+      "end": 110.812,
+      "speaker": null,
+      "confidence": 0,
+      "text": ":ما را در تلگرام دنبال کنيد T.me/Showtime T.me/iMovie_DL"
+    },
+    {
+      "index": 7,
+      "start": 115.616,
+      "end": 117.789,
+      "speaker": null,
+      "confidence": 0,
+      "text": "من خونه رو ترک نمی‏کنم"
+    },
+    {
+      "index": 8,
+      "start": 117.993,
+      "end": 121.372,
+      "speaker": null,
+      "confidence": 0,
+      "text": "تا الان 17 ساله که خونه رو ترک نکردم"
+    },
+    {
+      "index": 9,
+      "start": 121.788,
+      "end": 124.337,
+      "speaker": null,
+      "confidence": 0,
+      "text": "اگر از خونه برم بیرون، می‏میرم"
+    },
+    {
+      "index": 10,
+      "start": 124.541,
+      "end": 125.884,
+      "speaker": null,
+      "confidence": 0,
+      "text": "ببخشید که موضوع انقدر ناراحت کننده‏اس"
+    },
+    {
+      "index": 11,
+      "start": 128.462,
+      "end": 131.432,
+      "speaker": null,
+      "confidence": 0,
+      "text": "اشعه ایکس، لباسامو استریل می‏کنه"
+    },
+    {
+      "index": 12,
+      "start": 132.924,
+      "end": 135.723,
+      "speaker": null,
+      "confidence": 0,
+      "text": "من صاحب 100 تا تی‏شرت سفیدم"
+    },
+    {
+      "index": 13,
+      "start": 135.927,
+      "end": 138.225,
+      "speaker": null,
+      "confidence": 0,
+      "text": "لباس استاندارم همینه"
+    },
+    {
+      "index": 14,
+      "start": 139.514,
+      "end": 142.438,
+      "speaker": null,
+      "confidence": 0,
+      "text": "یه اتاقک مهر و موم شده برای تنظیم فشار هوا جلوی در ورودی نصب شده"
+    },
+    {
+      "index": 15,
+      "start": 142.643,
+      "end": 143.895,
+      "speaker": null,
+      "confidence": 0,
+      "text": "که غیرقابل نفوذ‏ـه"
+    },
+    {
+      "index": 16,
+      "start": 144.102,
+      "end": 146.901,
+      "speaker": null,
+      "confidence": 0,
+      "text": "وقتی در خونه باز بشه، هیچ چیز نمی‏تونه وارد خونه بشه"
+    },
+    {
+      "index": 17,
+      "start": 147.648,
+      "end": 150.026,
+      "speaker": null,
+      "confidence": 0,
+      "text": "اینطور نیست که دلم نخواد بیرون برم"
+    },
+    {
+      "index": 18,
+      "start": 150.233,
+      "end": 151.234,
+      "speaker": null,
+      "confidence": 0,
+      "text": "بلکه نمی‏تونم برم"
+    },
+    {
+      "index": 19,
+      "start": 151.443,
+      "end": 155.493,
+      "speaker": null,
+      "confidence": 0,
+      "text": "کوچیکترین ویروسی می‏تونه برام کشنده باشه انگار به همه چیز آلرژی دارم"
+    },
+    {
+      "index": 20,
+      "start": 155.697,
+      "end": 159.418,
+      "speaker": null,
+      "confidence": 0,
+      "text": "هرچیزی که بخورم، به هرچیزی که دست بزنم برام عواقب داره"
+    }
+  ],
+  "roster": [
+    {
+      "name": "مدي",
+      "aliases": [],
+      "lineCount": 109,
+      "tone": "neutral",
+      "firstLine": 2461.918,
+      "lastLine": 5366.611,
+      "topWords": [
+        "مدلين(10)",
+        "مدي(6)",
+        "اما(6)",
+        "داري(5)",
+        "ميکنم(4)",
+        "اين(4)",
+        "باشه(4)",
+        "چرا(4)"
+      ]
+    },
+    {
+      "name": "مدلين",
+      "aliases": [],
+      "lineCount": 109,
+      "tone": "neutral",
+      "firstLine": 2463.378,
+      "lastLine": 5371.449,
+      "topWords": [
+        "مدلين(9)",
+        "مدي(9)",
+        "بايد(6)",
+        "داخل(6)",
+        "نيست(5)",
+        "اگه(5)",
+        "اين(5)",
+        "خونه(4)"
+      ]
+    }
+  ],
+  "fullProfile": {
+    "name": "مدي",
+    "aliases": [],
+    "lineCount": 109,
+    "firstLine": 2461.918,
+    "lastLine": 5366.611,
+    "vocabulary": [
+      {
+        "word": "مدلين",
+        "count": 10
+      },
+      {
+        "word": "مدي",
+        "count": 6
+      },
+      {
+        "word": "اما",
+        "count": 6
+      },
+      {
+        "word": "داري",
+        "count": 5
+      },
+      {
+        "word": "ميکنم",
+        "count": 4
+      },
+      {
+        "word": "اين",
+        "count": 4
+      },
+      {
+        "word": "باشه",
+        "count": 4
+      },
+      {
+        "word": "چرا",
+        "count": 4
+      },
+      {
+        "word": "خيلي",
+        "count": 4
+      },
+      {
+        "word": "وقتي",
+        "count": 4
+      },
+      {
+        "word": "بود",
+        "count": 3
+      },
+      {
+        "word": "داشت",
+        "count": 3
+      },
+      {
+        "word": "مريض",
+        "count": 3
+      },
+      {
+        "word": "شده",
+        "count": 3
+      },
+      {
+        "word": "داره",
+        "count": 3
+      },
+      {
+        "word": "دروغ",
+        "count": 3
+      },
+      {
+        "word": "خواهش",
+        "count": 3
+      },
+      {
+        "word": "اينجا",
+        "count": 3
+      },
+      {
+        "word": "نيست",
+        "count": 3
+      },
+      {
+        "word": "بيرون",
+        "count": 3
+      },
+      {
+        "word": "الان",
+        "count": 3
+      },
+      {
+        "word": "اگه",
+        "count": 3
+      },
+      {
+        "word": "دارم",
+        "count": 3
+      },
+      {
+        "word": "بهت",
+        "count": 3
+      },
+      {
+        "word": "گفتم",
+        "count": 3
+      },
+      {
+        "word": "ايمني",
+        "count": 3
+      },
+      {
+        "word": "ميکني",
+        "count": 3
+      },
+      {
+        "word": "داخل",
+        "count": 3
+      },
+      {
+        "word": "اينکارو",
+        "count": 3
+      },
+      {
+        "word": "نکن",
+        "count": 3
+      }
+    ],
+    "tone": "neutral",
+    "toneScores": {
+      "aggressive": 0,
+      "warm": 0,
+      "sarcastic": 0,
+      "fearful": 0,
+      "formal": 0,
+      "playful": 0
+    },
+    "relationships": [
+      {
+        "name": "مدلين",
+        "weight": 573
+      }
+    ],
+    "sampleLines": [
+      "...مدي کاملا تنها بود،نياز داشت",
+      "اما کلماتي که رو کاغذ نوشته ميشه اينطور نيست",
+      "...مدي،چه غل",
+      "و تنها راه فهميدنش اينه که بيرون باشم",
+      "بيرون منتظرم- باشه،خيلي خب-",
+      "داري ميگي عاشقمي؟",
+      "بايد واسه خودت دست و پا کني",
+      "مدلين؟"
+    ]
+  }
+}
