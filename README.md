@@ -2,6 +2,8 @@
 
 **CineTalk is a free, open-source desktop video player that lets you talk to movie and series characters — and to the film itself — with real ratings, subtitle tools and spoiler-free answers.**
 
+> A cross-platform desktop video player with spoiler-free AI chat for film and series characters. Windows and Linux.
+
 CineTalk works on **Windows** and **Linux**. It opens a video, attaches a subtitle,
 turns the subtitle into a structured script, finds the characters, and opens a
 one-to-one chat with any character or with the film as a whole.
